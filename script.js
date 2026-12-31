@@ -887,7 +887,7 @@ function buildWords() {
 
     const names = document.createElement("span");
     names.className = "word-names";
-    names.textContent = word.name + " · " + pick(word.role);
+    names.textContent = pick(word.names);
 
     quote.appendChild(names);
     block.appendChild(quote);
