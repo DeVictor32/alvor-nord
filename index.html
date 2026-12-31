@@ -1,0 +1,178 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NORD — Coaching & Services Website Template</title>
+    <meta name="description"
+        content="An editorial website template for coaches, consultants and independent service providers. Edit everything in one CONFIG. No code, no subscription.">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400;1,500&family=Jost:wght@300;400;500&display=swap"
+        rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+
+    <!-- Header -->
+    <header class="site-header" id="siteHeader">
+        <a class="brand" href="#top" id="brandName"></a>
+
+        <nav class="main-nav">
+            <a href="#services" data-i18n="navServices"></a>
+            <a href="#packages" data-i18n="navPackages"></a>
+            <a href="#about" data-i18n="navAbout"></a>
+            <a href="#faq" data-i18n="navFaq"></a>
+        </nav>
+
+        <div class="header-actions">
+            <a class="header-cta" href="#booking" data-i18n="bookCall"></a>
+
+            <div class="lang-switch">
+                <button type="button" data-lang="fr">FR</button>
+                <span>|</span>
+                <button type="button" data-lang="en">EN</button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero -->
+        <section class="hero" id="hero">
+            <div class="hero-text">
+                <p class="hero-kicker" id="heroKicker"></p>
+                <h1 class="hero-line" id="heroLine"></h1>
+                <p class="hero-body" id="heroBody"></p>
+
+                <div class="hero-actions">
+                    <a class="button-gold" href="#booking" data-i18n="heroBook"></a>
+                    <a class="button-ghost" href="#packages" data-i18n="heroPackages"></a>
+                </div>
+
+                <p class="hero-note" id="heroNote"></p>
+            </div>
+
+            <div class="hero-photo">
+                <img id="heroPhoto" src="" alt="">
+            </div>
+        </section>
+
+        <!-- Proof strip -->
+        <section class="proof" id="proof">
+            <div class="proof-strip" id="proofStrip"></div>
+        </section>
+
+        <!-- For whom -->
+        <section class="for-whom" id="forWhom">
+            <div class="section-head">
+                <p class="section-kicker" data-i18n="forWhomTitle"></p>
+                <h2 class="section-title" data-i18n="forWhomHeading"></h2>
+            </div>
+            <div class="whom-list" id="whomList"></div>
+        </section>
+
+        <!-- Services -->
+        <section class="services" id="services">
+            <div class="section-head">
+                <p class="section-kicker" data-i18n="servicesTitle"></p>
+                <h2 class="section-title" data-i18n="servicesHeading"></h2>
+            </div>
+            <div class="service-list" id="serviceList"></div>
+        </section>
+
+        <!-- Packages -->
+        <section class="packages" id="packages">
+            <div class="section-head">
+                <p class="section-kicker" data-i18n="packagesTitle"></p>
+                <h2 class="section-title" data-i18n="packagesHeading"></h2>
+            </div>
+            <div class="package-list" id="packageList"></div>
+
+            <!-- Pathway builder -->
+            <div class="builder" id="builder">
+                <h3 class="builder-heading" data-i18n="builderTitle"></h3>
+
+                <p class="builder-label" data-i18n="baseLabel"></p>
+                <div class="builder-base" id="builderBase"></div>
+
+                <p class="builder-label" data-i18n="extrasLabel"></p>
+                <div class="builder-extras" id="builderExtras"></div>
+
+                <div class="builder-summary">
+                    <p class="builder-summary-title" data-i18n="summaryTitle"></p>
+                    <p class="builder-summary-lines" id="builderSummary"></p>
+                    <p class="builder-total"><span id="builderTotalLabel"></span> <strong id="builderTotal"></strong>
+                    </p>
+                    <button class="button-gold" id="builderSubmit" type="button" data-i18n="builderSubmit"></button>
+                    <p class="builder-note" data-i18n="builderNote"></p>
+                </div>
+            </div>
+        </section>
+
+        <!-- How it works -->
+        <section class="journey" id="journey">
+            <div class="section-head">
+                <p class="section-kicker" data-i18n="journeyTitle"></p>
+                <h2 class="section-title" data-i18n="journeyHeading"></h2>
+            </div>
+            <div class="step-list" id="stepList"></div>
+        </section>
+
+        <!-- About -->
+        <section class="about" id="about">
+            <div class="about-photo">
+                <img id="aboutPhoto" src="" alt="">
+            </div>
+            <div class="about-text">
+                <p class="section-kicker" data-i18n="aboutTitle"></p>
+                <h2 class="about-heading" id="aboutHeading"></h2>
+                <p class="about-body" id="aboutBody"></p>
+                <div class="chip-row" id="chipRow"></div>
+                <p class="about-signature" id="aboutSignature"></p>
+            </div>
+        </section>
+
+        <!-- Testimonials -->
+        <section class="words" id="words">
+            <div class="section-head">
+                <p class="section-kicker" data-i18n="wordsTitle"></p>
+            </div>
+            <div class="word-list" id="wordList"></div>
+        </section>
+
+        <!-- FAQ -->
+        <section class="faq" id="faq">
+            <div class="section-head">
+                <p class="section-kicker" data-i18n="faqTitle"></p>
+                <h2 class="section-title" data-i18n="faqHeading"></h2>
+            </div>
+            <div class="faq-list" id="faqList"></div>
+        </section>
+
+        <!-- Booking -->
+        <section class="booking" id="booking">
+            <p class="section-kicker" data-i18n="bookTitle"></p>
+            <h2 class="booking-heading" id="bookingHeading"></h2>
+            <p class="booking-body" id="bookingBody"></p>
+            <a class="button-gold" id="bookingButton" href="#" data-i18n="bookButton"></a>
+            <p class="booking-alt"><a id="scheduleLink" href="#" data-i18n="alreadyClient"></a></p>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer" id="siteFooter">
+        <p class="footer-name" id="footerName"></p>
+        <p class="footer-legal" id="footerLegal"></p>
+        <p class="footer-credit" data-i18n="footerCredit"></p>
+    </footer>
+
+    <!-- Back to top -->
+    <button class="back-to-top" id="backToTop" type="button" aria-label="Back to top">↑</button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
